@@ -6,3 +6,7 @@ export default function Card({ title, price }: { title: string; price: string })
     </div>
   );
 }
+
+export function PricingGrid() {
+  return <div className="grid">{[1, 2, 3].map((i) => <Card key={i} title={`Tier ${i}`} price={`$${i * 9}`} />)}</div>;
+}
